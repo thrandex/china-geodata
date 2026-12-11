@@ -1,0 +1,52 @@
+{
+  "build_time": "2026-12-11T11:52:43Z",
+  "sources": {
+    "v2fly": {
+      "repo": "v2fly/domain-list-community",
+      "release": "20261210040053",
+      "file": "dlc.dat",
+      "sha256": "acd4b662cda2127a2053473461a81cdc5c0ab0e3e1bfdb131707b2b08fb458fd"
+    },
+    "loyalsoldier": {
+      "repo": "Loyalsoldier/v2ray-rules-dat",
+      "branch": "release",
+      "commit": "6858b3dac5b73448a701f9f205bda0df516940aa",
+      "files": {
+        "direct-list.txt": "4573677cb083c380833ab7daad497881ad968ef95bce0a0fcfbaf29155cfcf00",
+        "china-list.txt": "35b7707f8b4c564933975a8260084981470a7522f9f4fee82cccea2880d9bd74",
+        "apple-cn.txt": "9fbb3bc9b6c9d81c4b1887ce4c81f816a676618592c3dbd2a8c742e14fbba32b",
+        "google-cn.txt": "35f95e0c5172cf4afac90aa542a2809ca8c84706173ef363b8ad870d27e9fa06"
+      }
+    }
+  },
+  "outputs": {
+    "geosite-cn.dat": {
+      "sha256": "0b73ae5111f113b86f54ff5d0a76b6da786103df670be02894fb9c6d73a4d25e",
+      "size": 131896,
+      "tags": [
+        "CN"
+      ],
+      "rules": 6852,
+      "counts": {
+        "RootDomain": 6805,
+        "Full": 44,
+        "Plain": 0,
+        "Regex": 3
+      }
+    },
+    "geosite-cn-enhanced.dat": {
+      "sha256": "5f9988ff601a39606d2fe59f197dcfb2950f0f41901d8c6f55e222f1e5208e21",
+      "size": 1918466,
+      "tags": [
+        "CN"
+      ],
+      "rules": 108875,
+      "counts": {
+        "RootDomain": 108458,
+        "Full": 409,
+        "Plain": 0,
+        "Regex": 8
+      }
+    }
+  }
+}
